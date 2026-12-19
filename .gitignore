@@ -1,0 +1,6 @@
+@"
+Product-Inventory-Manager/node_modules/
+Product-Inventory-Manager/.next/
+Product-Inventory-Manager/.env*
+!Product-Inventory-Manager/.env.example
+"@ | Set-Content .gitignore
